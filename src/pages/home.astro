@@ -38,53 +38,29 @@ const cursorColor = visitor?.color ?? "pink";
     <main class="flex flex-col gap-6 sm:gap-8 p-4 sm:p-6 md:p-12 flex-1 min-w-0" data-home-main>
       <div class="flex flex-col gap-8" data-home-stack>
         <LatestLog date="Apr 12, 2026">
-          <a
-            href="https://simonilincev.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="latest-log__site-link">@Simon Ilincev</a
-          >
-          and I have just launched
-          <a
-            href="https://lingofable.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-site-preview
-            class="latest-log__site-link"
-            >Lingofable<span class="latest-log__preview" aria-hidden="true">
-              <span class="site-preview__chrome">
-                <span class="site-preview__dots"><i></i><i></i><i></i></span>
-                <span class="site-preview__url">lingofable.com</span>
-              </span>
-              <span
-                class="site-preview__thumb"
-                style="background-image: url(/images/projects/lingofable.png);"></span>
-            </span></a
-          >, a language learning app based on comprehensible input! Currently, I'm also building
-          <a
-            href="https://sklonuj.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-site-preview
-            class="latest-log__site-link"
-            >Skloňuj<span class="latest-log__preview" aria-hidden="true">
-              <span class="site-preview__chrome">
-                <span class="site-preview__dots"><i></i><i></i><i></i></span>
-                <span class="site-preview__url">sklonuj.com</span>
-              </span>
-              <span
-                class="site-preview__thumb"
-                style="background-image: url(/images/projects/sklonuj.png);"></span>
-            </span></a
-          >, a tool for Czech learners to practice noun declension — it's being piloted by four
-          universities.
+          I am currently making a project that I made for travelers who are always confused about calculating all the finances that have been spent by each traveler. I called this project <span style="color: #f8f8f8">Udunans</span>, and it is going to be a real-life solution for travelers to manage their finances.
         </LatestLog>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start max-w-[1072px]">
           <div class="flex flex-col gap-8 md:pt-0">
             <ProjectIndexCard
-              title="Lingofable"
+              title="Udunans"
               number={1}
+              role="Co-Founder, Design, Dev, Marketing"
+              team="Only me"
+              shipped="April 2026 - present"
+              status="On Progress"
+              sideProject
+              description="A mobile app focused on travelers who are always confused about calculating all the finances that have been spent by each traveler."
+              image="/images/projects/lingofable.gif"
+              imageHeight={280}
+              imagePosition="bottom"
+              href="/work/udunans"
+              tilt={-0.6}
+            />
+            <ProjectIndexCard
+              title="Lingofable"
+              number={2}
               role="Co-Founder, Design, Dev, Marketing"
               team="with Simon Ilincev"
               shipped="Oct 2025 - present"
@@ -113,7 +89,7 @@ const cursorColor = visitor?.color ?? "pink";
             />
             <ProjectIndexCard
               title="Loop"
-              number={5}
+              number={4}
               role="Product Manager, Design Engineer"
               team="1 PM, 2 designers, 3 developers"
               shipped="Feb 2026 - present"
@@ -129,7 +105,7 @@ const cursorColor = visitor?.color ?? "pink";
           <div class="flex flex-col gap-8 md:pt-10">
             <ProjectIndexCard
               title="Splunk"
-              number={2}
+              number={5}
               role="Product Design Intern"
               team="Data Management"
               shipped="Summer 2025"
@@ -142,7 +118,7 @@ const cursorColor = visitor?.color ?? "pink";
             />
             <ProjectIndexCard
               title="Skloňuj"
-              number={4}
+              number={6}
               role="Design, Dev"
               team="Solo"
               shipped="March 2026 - present"
@@ -157,7 +133,7 @@ const cursorColor = visitor?.color ?? "pink";
             />
             <ProjectIndexCard
               title="Microsoft Copilot for Sales"
-              number={6}
+              number={7}
               role="Design Consultant"
               team="2 PMs, 5 design consultants"
               shipped="Jan - May 2025"
@@ -172,7 +148,7 @@ const cursorColor = visitor?.color ?? "pink";
             />
             <ProjectIndexCard
               title="CU Reviews"
-              number={7}
+              number={8}
               role="Product Manager, Designer"
               team="1 PM, 2 designers, 3 developers, 1 PMM"
               shipped="Feb 2024 - Jan 2025"

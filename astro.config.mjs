@@ -4,6 +4,7 @@ import cloudflare from "@astrojs/cloudflare";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
+  devToolbar: { enabled: false },
   site: "https://meganyap.me",
   output: "server",
   adapter: cloudflare({
