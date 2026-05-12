@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { returning = false } = Astro.props;
-const titleWords = ["Megan\u2019s", "World"];
+const titleWords = ["Falllein\u2019s", "World"];
 
 // The Paul Graham quote, split into words. Words wrapped in [shoved] still
 // carry their styled spans (white emphasis on "discoveries" + "by you").
@@ -52,27 +52,25 @@ const quote: Word[] = [
         </p>
       </div>
 
-      <div class="flex flex-col items-center gap-4">
+      <div class="flex flex-col items-center gap-6">
         <a
           id="enter-cta"
-          href={returning ? "/home" : "/onboarding"}
+          href="/onboarding"
           data-returning={returning ? "" : undefined}
-          class="btn-springy font-[family-name:var(--font-mono)] inline-flex items-center justify-center px-3 py-2 rounded-[12px] bg-[var(--color-bg)] text-[var(--color-ink)] text-[14px] uppercase leading-none whitespace-nowrap"
+          class="btn-springy font-[family-name:var(--font-mono)] inline-flex items-center justify-center px-8 py-4 rounded-[16px] bg-[var(--color-bg)] text-[var(--color-ink)] text-[15px] font-medium uppercase leading-none tracking-wide whitespace-nowrap"
         >
           explore →
         </a>
-        {!returning && (
-          <a
-            href="/home"
-            data-skip-link
-            class="font-[family-name:var(--font-mono)] text-xs uppercase text-[var(--color-ink-mute)] hover:text-[var(--color-ink-inverted)] transition-colors leading-none tracking-wide"
-            style="opacity: 0.55; transition: opacity 0.24s var(--ease-out-soft), color 0.24s var(--ease-out-soft);"
-            onmouseover="this.style.opacity='0.85'"
-            onmouseout="this.style.opacity='0.55'"
-          >
-            skip intro
-          </a>
-        )}
+        <a
+          href="/home"
+          data-skip-link
+          class="font-[family-name:var(--font-mono)] text-[13px] uppercase text-[var(--color-ink-mute)] hover:text-[var(--color-ink-inverted)] transition-all duration-300 leading-none tracking-[0.12em]"
+          style="opacity: 0.5; filter: contrast(0.8);"
+          onmouseover="this.style.opacity='0.9'; this.style.filter='none'"
+          onmouseout="this.style.opacity='0.5'; this.style.filter='contrast(0.8)'"
+        >
+          skip intro
+        </a>
       </div>
     </div>
 

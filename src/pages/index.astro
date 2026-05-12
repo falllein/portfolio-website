@@ -90,7 +90,7 @@ const isReturning = visitor !== null;
         triggered = true;
 
         const isReturning = btn!.hasAttribute("data-returning");
-        const destination = isReturning ? "/home" : "/onboarding";
+        const destination = btn!.getAttribute("href") || "/onboarding";
 
         const reducedMotion = window.matchMedia?.(
           "(prefers-reduced-motion: reduce)",
